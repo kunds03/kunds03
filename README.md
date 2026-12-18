@@ -15,7 +15,7 @@
 - 🫧 **Currently working on:** Building cool full-stack & compute projects
 - 🪷 **Exploring:** Parallel computing, web architecture, and clean UI design
 - 🫧 **Ask me about:** Python, C/C++, CUDA, or React & TypeScript
-- 🪷 **Reach me at:** `your.email@example.com`
+- 🪷 **Linkedin:** 
 
 ---
 
@@ -58,4 +58,3 @@
 <p align="center">
   <img src="https://vercel.app" width="100%" />
 </p>
-
