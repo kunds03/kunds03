@@ -6,7 +6,7 @@
   <tr>
     <td colspan="2" align="center">
       <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-C2457F?style=for-the-badge" alt="LinkedIn"></a>
-      <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-C2457F?style=for-the-badge" alt="Email"></a>
+      <a href="https://YOUR_WEBSITE"><img src="https://img.shields.io/badge/Portfolio-C2457F?style=for-the-badge" alt="Portfolio"></a>
     </td>
   </tr>
   <tr>
