@@ -1,6 +1,6 @@
 
 
-<img src="./assets/banner.jpg" alt="Pink lotus flowers and bubbles on a sunlit pond" width="100%">
+<img src="banner.jpg" alt="Pink lotus flowers and bubbles on a sunlit pond" width="100%">
 
 <table>
   <tr>
@@ -23,7 +23,7 @@
       <p>Currently building <b>PROJECT</b> (ONE_LINE_DESCRIPTION).</p>
     </td>
     <td width="30%" align="center">
-      <img src="./assets/character.png" alt="Sleepy bunny meditating on a lotus" width="210">
+      <img src="character.png" alt="Sleepy bunny meditating on a lotus" width="210">
     </td>
   </tr>
   <tr>
@@ -43,6 +43,6 @@
   </tr>
 </table>
 
-<img src="./assets/divider.jpg" alt="" width="100%">
+<img src="divider.jpg" alt="" width="100%">
 
 <p align="center"><sub>Artwork isn't mine. Both images were found on Pinterest.</sub></p>
