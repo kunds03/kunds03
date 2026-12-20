@@ -1,5 +1,4 @@
 
-<!-- Replace everything in CAPS: YOUR_NAME, YOUR_LINKEDIN, YOUR_EMAIL, INTEREST_1..3, PROJECT... -->
 
 <img src="./assets/banner.jpg" alt="Pink lotus flowers and bubbles on a sunlit pond" width="100%">
 
@@ -12,7 +11,7 @@
   </tr>
   <tr>
     <td colspan="2">
-      <h3>Hey there! I'm YOUR_NAME 👋</h3>
+      <h3> Hello Im Kundana Anumakonda!🪷🫧 <h3>
     </td>
   </tr>
   <tr>
@@ -46,4 +45,4 @@
 
 <img src="./assets/divider.jpg" alt="" width="100%">
 
-<p align="center"><sub>Artwork isn't mine. Both images were found on Pinterest: the lotus pond (original artist unknown) and the bunny, which appears to be Usagi from <i>Chiikawa</i> by Nagano. If either is yours, open an issue and I'll credit you or take it down.</sub></p>
+<p align="center"><sub>Artwork isn't mine. Both images were found on Pinterest.</sub></p>
