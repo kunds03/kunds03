@@ -17,9 +17,9 @@
   <tr>
     <td width="70%" valign="top">
       <br>
-      <p><b>Developer</b> working across systems, GPU and web</p>
-      <p>I write low-level code in <b>C</b>, <b>C++</b> and <b>CUDA</b>, build web apps with <b>React</b> and <b>TypeScript</b>, and use <b>Python</b> for everything in between.</p>
-      <p><b>Interests:</b> INTEREST_1, INTEREST_2 and INTEREST_3.</p>
+      <p><b>Developer</b> interested in learning more on GPUS, AI/ML, and system opitimization</p>
+      <p>I write low-level code in <b>C</b>, <b>C++</b> and <b>CUDA</b>, and use <b>Python</b> for back-end development and AI.</p>
+      <p><b>Interests:</b> Back-end Development, AI/ML </p>
       <p>Currently working on learning CUDA and finishing my Physics Free Vibrations Graphing Tool.</p>
     </td>
     <td width="30%" align="center">
