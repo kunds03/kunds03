@@ -5,7 +5,7 @@
 <table>
   <tr>
     <td colspan="2" align="center">
-      <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-FFC2DD?style=for-the-badge" alt="LinkedIn"></a>
+      <a href="https://www.linkedin.com/in/kundana-anumakonda"><img src="https://img.shields.io/badge/LinkedIn-FFC2DD?style=for-the-badge" alt="LinkedIn"></a>
       <a href="https://kundana-portfolio-delta.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-FFC2DD?style=for-the-badge" alt="Portfolio"></a>
     </td>
   </tr>
