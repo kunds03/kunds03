@@ -20,7 +20,7 @@
       <p><b>Developer</b> working across systems, GPU and web</p>
       <p>I write low-level code in <b>C</b>, <b>C++</b> and <b>CUDA</b>, build web apps with <b>React</b> and <b>TypeScript</b>, and use <b>Python</b> for everything in between.</p>
       <p><b>Interests:</b> INTEREST_1, INTEREST_2 and INTEREST_3.</p>
-      <p>Currently building <b>PROJECT</b> (ONE_LINE_DESCRIPTION).</p>
+      <p>Currently working on learning CUDA and finishing my Physics Free Vibrations Graphing Tool.</p>
     </td>
     <td width="30%" align="center">
       <img src="character.png" alt="Sleepy bunny meditating on a lotus" width="210">
