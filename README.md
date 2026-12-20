@@ -26,18 +26,7 @@
       <img src="character.png" alt="Sleepy bunny meditating on a lotus" width="210">
     </td>
   </tr>
-        <tr>
-  <td colspan="2" align="center">
-    <br>
-    <b>Certifications</b>
-    <br><br>
-    <img src="https://img.shields.io/badge/IBM-Web_Development:_HTML5%2C_CSS3%2C_JavaScript-0F3D3A?style=for-the-badge&labelColor=FFC2DD" alt="IBM: Web Development with HTML5, CSS3, and JavaScript">
-    <br>
-    <img src="https://img.shields.io/badge/IBM-Introduction_to_Cloud_Computing-0F3D3A?style=for-the-badge&labelColor=FFC2DD" alt="IBM: Introduction to Cloud Computing">
-    <br>
-    <img src="https://img.shields.io/badge/Microsoft-Office_2016:_Word%2C_PowerPoint%2C_Excel-0F3D3A?style=for-the-badge&labelColor=FFC2DD" alt="Microsoft Office 2016: Word, PowerPoint, and Excel">
-    <br><br>
-  </td>
+<tr>
 </tr>
   <tr>
     <td colspan="2" align="center">
