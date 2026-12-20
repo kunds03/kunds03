@@ -17,10 +17,10 @@
   <tr>
     <td width="70%" valign="top">
       <br>
-      <p><b>Developer</b> interested in learning more on GPUS, AI/ML, and system opitimization</p>
-      <p>I write low-level code in <b>C</b>, <b>C++</b> and <b>CUDA</b>, and use <b>Python</b> for back-end development and AI.</p>
-      <p><b>Interests:</b> Back-end Development, AI/ML </p>
-      <p>Currently working on learning CUDA and finishing my Physics Free Vibrations Graphing Tool.</p>
+      <p>🫧<b>Developer</b> interested in learning more on GPUS, AI/ML, and system opitimization</p>
+      <p>🫧I write low-level code in <b>C</b>, <b>C++</b> and <b>CUDA</b>, and use <b>Python</b> for back-end development and AI.</p>
+      <p>🫧<b>Interests:</b> Back-end Development, AI/ML </p>
+      <p>🫧Currently working on learning CUDA and finishing my Physics Free Vibrations Graphing Tool.</p>
     </td>
     <td width="30%" align="center">
       <img src="character.png" alt="Sleepy bunny meditating on a lotus" width="210">
