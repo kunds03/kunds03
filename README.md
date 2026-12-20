@@ -33,11 +33,13 @@
       <img src="https://img.shields.io/badge/C-0F3D3A?style=for-the-badge&logo=c&logoColor=8CC4FF" alt="C">
       <img src="https://img.shields.io/badge/C%2B%2B-0F3D3A?style=for-the-badge&logo=cplusplus&logoColor=8CC4FF" alt="C++">
       <img src="https://img.shields.io/badge/CUDA-0F3D3A?style=for-the-badge&logo=nvidia&logoColor=76B900" alt="CUDA">
+      <img src="https://img.shields.io/badge/REST_APIs-0F3D3A?style=for-the-badge" alt="REST APIs">
       <br>
       <img src="https://img.shields.io/badge/JavaScript-0F3D3A?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
       <img src="https://img.shields.io/badge/TypeScript-0F3D3A?style=for-the-badge&logo=typescript&logoColor=6CB6FF" alt="TypeScript">
       <img src="https://img.shields.io/badge/React-0F3D3A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
       <img src="https://img.shields.io/badge/HTML-0F3D3A?style=for-the-badge&logo=html5&logoColor=FF8A5C" alt="HTML">
+      <img src="https://img.shields.io/badge/SQL-0F3D3A?style=for-the-badge&logo=mysql&logoColor=8CC4FF" alt="SQL">
       <br><br>
     </td>
   </tr>
